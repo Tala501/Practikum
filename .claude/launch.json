@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "studio",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "/Users/talamsalem/Desktop/תואר ראשון/שנה ב/שנה ב סמסטר ב/מערכות מידע /הקבצים לעבודה - שפירא/DNA - System", "run", "dev"],
+      "port": 5174
+    },
+    {
+      "name": "tambour-dna",
+      "runtimeExecutable": "/Users/talamsalem/Desktop/TambourDNA/.venv/bin/python",
+      "runtimeArgs": ["/Users/talamsalem/Desktop/TambourDNA/app.py"],
+      "port": 5001
+    }
+  ]
+}
